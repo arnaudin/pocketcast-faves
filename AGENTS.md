@@ -15,4 +15,4 @@ Ryan's shared context lives in the `arnaudin/context` repo (on his Mac at `~/Doc
 
 ## Before you finish
 
-If you learned something the next agent needs, update `projects/pocketcast-faves.md` in the context repo too, in its own pull request.
+If you learned something the next agent needs, update `projects/pocketcast-faves.md` in the context repo too. Commit it straight to `main` there and push; no branch or pull request needed.
